@@ -113,7 +113,7 @@ export default function AddMGG({ setToast }) {
       const addDB = clientParams.get('addDB');
 
       let apiUrl =
-        'https://api6-production-91f9.up.railway.app/addmgg';
+        'https://api6-production-be89e06c.up.railway.app/addmgg';
 
       if (addDB === 'false') {
         apiUrl += '?addDB=false';
